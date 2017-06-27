@@ -1,30 +1,34 @@
 # PSU CS 461/561
 Open Source Software Development  
-Summer 2017 [[Sections]]
+Summer 2017 [[Sections|sections]]
 
 Welcome.  This Wiki is dedicated to our project course in
 open source software development for the UNIX environment.
 
-If you are a student, please begin by registering on this
-Wiki by clicking the Edit button at the top of this page.
-Use the passcode given to you by email.  A Wiki is a
-collaborative web site: once you're registered, you can (and
-should) help maintain these pages, and use the site as a
-work area.
+This is a wiki. A wiki is a collaborative web site: once
+you're registered, you can (and should) help maintain these
+pages, and use the site as a work area. This wiki is hosted
+on GitHub under the project
+[psu-oss-2017][http://github.com/psu-oss-2017], which you
+and your summer project will join once you get started.
 
-The course email list (for registered users only) is at
-<oss2016@svcs.cs.pdx.edu>
-(to sign up, click
-[here](http://svcs.cs.pdx.edu/mailman/listinfo/oss2016)).
+We will be using [Slack](http://slack.com) as our primary course
+communications tool. You will be expected to be available to
+participate in the Slack discussion. You must use your
+`@pdx.edu` email address and your real name to sign up. A
+link to get you started will be sent to you once the course
+is underway.
+
 On the rare occasion that someone is hanging on IRC, they'll
 be at
 [irc://irc.cat.pdx.edu:6667/osdl](irc://irc.cat.pdx.edu:6667/osdl).
 
 Much information is available at the pages of the
-[2015](http://wiki.cs.pdx.edu/oss2015)
+[2016](http://wiki.cs.pdx.edu/oss2016)
 offering of this course.
 
 Other offerings that are still available:
+[2014](http://wiki.cs.pdx.edu/oss2015),
 [2014](http://wiki.cs.pdx.edu/oss2014),
 [2013](http://wiki.cs.pdx.edu/oss2013),
 [2012](http://wiki.cs.pdx.edu/oss2012),
@@ -38,19 +42,15 @@ Other offerings that are still available:
 
    * <bart@cs.pdx.edu> -- Bart Massey, your instructor.
    * [support@cat.pdx.edu](mailto:support@cat.pdx.edu) -- For help with systems and software
-   * [oss2016@svcs.cs.pdx.edu](mailto:oss2016@svcs.cs.pdx.edu) -- Course e-mail list
    * [irc://irc.cat.pdx.edu](irc://irc.cat.pdx.edu/osdl) --  Course IRC channel
 
 ## User and Project Pages
 
-Once we are up and running, every developer/team should put
-a link in the [[course_projects|projects]] area.  The pages
-of individual users also often have links to project
-pages. There's a [[list|project-reqs]] of things that should be on the project page.  You will need to pick a day
-and time for your [[final_presentation|presentations]].
-
-   * [[Projects|projects]]
-
+Once we are up and running, every developer/team will
+create a GitHub project under our organization. There's a
+[[list|project-reqs]] of things that should be in the
+project `README`.  You will need to pick a day
+and time for your [[presentations]].
 
 ## Web Resources
 
@@ -70,14 +70,6 @@ and time for your [[final_presentation|presentations]].
    * [A Little bit of OSS humor](http://xkcd.com/225/)
    * [Really good hints for Vim from Bram](http://www.moolenaar.net/habits.html)
 
-### Free Project Hosting
-
-   * [GitHub](http://www.github.com/) - [Git](http://www.git-scm.com/)-based
-   * [BitBucket](http://www.bitbucket.org/) - [Mercurial](http://mercurial.selenic.com/)-based
-   * [Launchpad](http://launchpad.net/) - [Bazaar](http://bazaar.canonical.com/en/)-based
-   * [SourceForge](http://sourceforge.net/) - [Subversion](http://subversion.apache.org/), Git, Mercurial, Bazaar, or [CVS](http://www.nongnu.org/cvs/)-based depending on configuration
-   * [Google Code](http://code.google.com/) - Subversion or Mercurial-based depending on configuration
-
 ### Entrepreneurship
 
    * [SCORE](http://www.scorepdx.org/) - Service Corps of Retired Executives: Great for general small-business advice, free.
@@ -89,36 +81,36 @@ and time for your [[final_presentation|presentations]].
 
 ## Schedule
 
-<table>
-<tr><th>W</th><th>Date</th><th>Topic</th></tr>
-<tr><td align="right">1</td><td align="right">20-21 June</td><td><a href="lectures/intro">Introduction, Projects</a></td></tr>
-<tr><td align="right">1</td><td align="right">22-23 June</td><td>Open Source Bridge Day</tr>
-<tr><td align="right">2</td><td align="right">27-28 June</td><td><a href="lectures/setup.html">Project Setup</a></td></tr>
-<tr><td align="right">2</td><td align="right">29-30 June</td><td><a href="lectures/scms.html">Source Code Management; GIT</a></td></tr>
-<tr><td align="right">3</td><td align="right">4
-July</td><td><b>Independence Day:</b> <em>no class meeting</em></td></tr>
-<tr><td align="right">3</td><td align="right">5
-July</td><td>Work Day</td></tr>
-<tr><td align="right">3</td><td align="right">6-7 July</td><td><a href="lectures/legal1.html">Legal 1</a></td></tr>
-<tr><td align="right">4</td><td align="right">11-12 July</td><td><a href="lectures/tools.html">Scripting and Tools</a></td></tr>
-<tr><td align="right">4</td><td align="right">13-14 July</td><td><a href="lectures/debugging.html">Debugging</a></td></tr>
-<tr><td align="right">5</td><td align="right">18-19
-July</td><td><a href="lectures/workflow.html">Workflow</a></td></tr>
-<tr><td align="right">5</td><td align="right">20-21 July</td><td>Work Day</td></tr>
-<tr><td align="right">6</td><td align="right">25-26 July</td><td><em>Legal/Ethical</em></td></tr>
-<tr><td align="right">6</td><td align="right">27-28 July</td><td>Work Day</td></tr>
-<tr><td align="right">7</td><td align="right">1-2 Aug </td><td><a href="lectures/deployment.html">Project Deployment</a></tr>
-<tr><td align="right">7</td><td align="right">3-4 Aug </td><td><a href="lectures/business.html">Business and Jobs</a></td></tr>
-<tr><td align="right">8</td><td align="right">8-9 Aug </td><td>Project Presentations</td></tr>
-<tr><td align="right">8</td><td align="right">10-11 Aug </td><td>Project Presentations</td></tr>
-</table>
+* **Week 1, June 27-29:**
+  * [[Introduction, Projects|lectures/intro]]
+  * [[Project Setup|lectures/setup]]
+* **Week 2, July 4-6:**
+  * July 4 is *US Independence Day,* no class meeting
+  * [[Source Code Management with Git|lectures/scms]]
+* **Week 3, July 11-13:**
+  * [[Scripting and Tools|lectures/tools]]
+  * [[Law and Ethics|lectures/legal1]]
+* **Week 4, July 18-20:**
+  * [[Debugging|lectures/debugging]]
+  * [[Workflow|lectures/workflow]]
+* **Week 5, July 25-27:**
+  * *Work Days*
+* **Week 6, August 1-3:**
+  * *Work Days*
+* **Week 7, August 8-10:**
+  * [[Project Deployment|lectures/deployment]]
+  * [[Business and Jobs|lectures/business]]
+* **Week 8, August 15-17:**
+  * *Project Presentations*
 
 ## Final project requirements
 
-Final project due: Friday, August 12th at 5:00 PM
+Final project are due Friday of week eight of class at 5:00
+PM. There will be no formal turn-in: instead, the project
+GitHub repository will be graded directly.
 
 There is a checklist of
-[[project_requirements|project-reqs]].
+[[project requirements|project-reqs]].
 A deduction of between a half-grade and a full
 letter grade will generally be the result of failing
 to meet these requirements (especially the copyright/license
