@@ -2,4 +2,4 @@
 Portland State University  
 Summer 2017
 
-[[TestPage]]
+[[TestPage|testpage]]
