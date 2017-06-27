@@ -1,7 +1,6 @@
 # PSU CS 461/561
 Open Source Software Development  
-Summer 2016  (20 June&mdash;12 August)  MW 1300-1520 UH 1145-1405  
-Lab: FAB 88-10 (CS Linux Lab)
+Summer 2017 [[Sections]]
 
 Welcome.  This Wiki is dedicated to our project course in
 open source software development for the UNIX environment.
