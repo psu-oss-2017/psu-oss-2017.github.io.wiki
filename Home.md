@@ -1,6 +1,6 @@
 # PSU CS 461/561
 Open Source Software Development  
-Summer 2017 [[Sections|sections]]
+Summer 2017 ([[Sections|sections]])
 
 Welcome.  This Wiki is dedicated to our project course in
 open source software development for the UNIX environment.
@@ -9,7 +9,7 @@ This is a wiki. A wiki is a collaborative web site: once
 you're registered, you can (and should) help maintain these
 pages, and use the site as a work area. This wiki is hosted
 on GitHub under the project
-[psu-oss-2017][http://github.com/psu-oss-2017], which you
+[psu-oss-2017](http://github.com/psu-oss-2017), which you
 and your summer project will join once you get started.
 
 We will be using [Slack](http://slack.com) as our primary course
@@ -82,24 +82,24 @@ and time for your [[presentations]].
 ## Schedule
 
 * **Week 1, June 27-29:**
-  * [[Introduction, Projects|lectures/intro]]
-  * [[Project Setup|lectures/setup]]
+  * [[Introduction, Projects|lectures-intro]]
+  * [[Project Setup|lectures-setup]]
 * **Week 2, July 4-6:**
   * July 4 is *US Independence Day,* no class meeting
-  * [[Source Code Management with Git|lectures/scms]]
+  * [[Source Code Management with Git|lectures-scms]]
 * **Week 3, July 11-13:**
-  * [[Scripting and Tools|lectures/tools]]
-  * [[Law and Ethics|lectures/legal1]]
+  * [[Scripting and Tools|lectures-tools]]
+  * [[Law and Ethics|lectures-legal1]]
 * **Week 4, July 18-20:**
-  * [[Debugging|lectures/debugging]]
-  * [[Workflow|lectures/workflow]]
+  * [[Debugging|lectures-debugging]]
+  * [[Workflow|lectures-workflow]]
 * **Week 5, July 25-27:**
   * *Work Days*
 * **Week 6, August 1-3:**
   * *Work Days*
 * **Week 7, August 8-10:**
-  * [[Project Deployment|lectures/deployment]]
-  * [[Business and Jobs|lectures/business]]
+  * [[Project Deployment|lectures-deployment]]
+  * [[Business and Jobs|lectures-business]]
 * **Week 8, August 15-17:**
   * *Project Presentations*
 
