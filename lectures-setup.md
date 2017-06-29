@@ -8,7 +8,7 @@ Copyright © 2013 Bart Massey
 
 * OSS Practices
   * "Patch-driven" incremental development
-    * Start with a small thing (1000 lines?) that does
+    * Start with a small thing (100 lines? 1000?) that does
       something useful
     * Start with something thrown over the wall
   * Code-centric development: "code is cheap"
@@ -42,16 +42,7 @@ Copyright © 2013 Bart Massey
 	users and developers minimal legal grief and
         concern, use the MIT license
     * Set up the project
-      * SCMS repository
-        * Choose:
-          * If your code needs to work with or interoperate with
-            code under an existing repository, use theirs
-          * Pick something you're familiar with, if it's
-            reasonable
-	  * Pick a distributed SCMS
-	  * Pick Git
-      * Public SCMS hosting
-        * Conditioned by choice of SCMS: GitHub for Git, etc
+      * Git / Github repository
       * Get your programming tools / environment
       * Get your build environment set up
       * Get your web page / README.md / whatever set up
