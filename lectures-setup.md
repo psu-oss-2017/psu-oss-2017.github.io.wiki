@@ -30,19 +30,23 @@ Copyright © 2013 Bart Massey
       * Short, easy to pronounce
       * Interesting, amusing, fun
     * Pick a license
+      * <http://opensource.org>
       * If your code needs to work with or interoperate with
         code under an existing OSS license, use theirs
       * If you think the hardest thing in your project is
         attracting many quality developers, or if you
-	feel strongly about how other people use your code,
-	or if you really think you'll need legal/license
+        feel strongly about how other people use your code,
+        or if you really think you'll need legal/license
         help later on, choose the GPL
       * If you think the hardest thing in your project is
         attracting many users, or if want to cause other
-	users and developers minimal legal grief and
+        users and developers minimal legal grief and
         concern, use the MIT license
     * Set up the project
       * Git / Github repository
+        * Create account for yourself at Github.com
+        * Create project following Github instructions
+        * Further instructions to be determined.
       * Get your programming tools / environment
       * Get your build environment set up
       * Get your web page / README.md / whatever set up
