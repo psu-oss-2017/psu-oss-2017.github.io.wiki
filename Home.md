@@ -2,6 +2,14 @@
 Open Source Software Development  
 Summer 2017 ([[Sections|sections]])
 
+Things To Do:
+
+* Fill out the Enrollment Form: <https://goo.gl/forms/MB5JUgBNnQmuxpHB3>
+* Visit an Open Source Event and write a report: <http://calagator.org>
+* Put a Week 3 Report in your project README
+
+---
+
 Welcome.  This Wiki is dedicated to our project course in
 open source software development for the UNIX environment.
 
