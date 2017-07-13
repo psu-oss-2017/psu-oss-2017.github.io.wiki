@@ -97,7 +97,7 @@ and time for your [[presentations]].
   * [[Source Code Management with Git|lectures-scms]]
 * **Week 3, July 11-13:**
   * [[Scripting and Tools|lectures-tools]]
-  * [[Law and Ethics|lectures-legal1]] ([slides](/lectures-oss-law-ethics.pdf))
+  * [[Law and Ethics|lectures-legal1]] ([slides](lectures-oss-law-ethics.pdf))
 * **Week 4, July 18-20:**
   * [[Debugging|lectures-debugging]]
   * [[Workflow|lectures-workflow]]
