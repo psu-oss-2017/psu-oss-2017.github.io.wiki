@@ -1,9 +1,7 @@
 ## CS 461/561 Project Requirements
 
-You need a link from the [[course_projects|projects]]
-area to a web page that serves as the home page for your
-project.  At a minimum, the following should be present on
-your project home page:
+At a minimum, the following should be present on your
+project home page:
 
   * Your name(s).
   * Your project name.
@@ -17,7 +15,6 @@ your project home page:
     * A COPYING file containing copyright and license information
   * User and/or developer docs sufficient to let end users work with the software and/or developers understand it.  Recommended process: Write something minimal, then have someone else review it to find places where it is insufficient.  Repeat as needed.
   * Source code
-    * Link or directions to SCMS repo.
     * Optionally a tarball containing a stable build.  However, don't do this unless you can keep it in sync with the SCMS easily.
     * Optionally binaries, but consistency with SCMS and
       platform make this a bad idea unless it's unlikely
