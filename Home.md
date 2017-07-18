@@ -4,14 +4,14 @@ Summer 2017 ([[Sections|sections]])
 
 Things To Do:
 
-* Fill out the Enrollment Form: <https://goo.gl/forms/MB5JUgBNnQmuxpHB3>
 * Visit an Open Source Event and write a report: <http://calagator.org>
-* Put a Week 3 Report in your project README
 
 ---
 
-Welcome.  This Wiki is dedicated to our project course in
-open source software development for the UNIX environment.
+Welcome.  This Wiki is dedicated to our
+[project course](http://psu-oss-2017.github.io) in open
+source software development for the UNIX environment.  There
+is a list of current projects there.
 
 This is a wiki. A wiki is a collaborative web site: once
 you're registered, you can (and should) help maintain these
@@ -28,8 +28,7 @@ link to get you started will be sent to you once the course
 is underway.
 
 On the rare occasion that someone is hanging on IRC, they'll
-be at
-[irc://irc.cat.pdx.edu:6667/osdl](irc://irc.cat.pdx.edu:6667/osdl).
+be at <irc://irc.cat.pdx.edu:6667/osdl>.
 
 Much information is available at the pages of the
 [2016](http://wiki.cs.pdx.edu/oss2016)
@@ -54,11 +53,9 @@ Other offerings that are still available:
 
 ## User and Project Pages
 
-Once we are up and running, every developer/team will
-create a GitHub project under our organization. There's a
-[[list|project-reqs]] of things that should be in the
-project `README`.  You will need to pick a day
-and time for your [[presentations]].
+Every developer/team should create a GitHub project under
+our organization. There's a [[list|project-reqs]] of things
+that should be in the project `README`.
 
 ## Web Resources
 
