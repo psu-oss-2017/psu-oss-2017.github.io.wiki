@@ -23,7 +23,7 @@ and your summer project will join once you get started.
 We will be using [Slack](http://slack.com) as our primary course
 communications tool. You will be expected to be available to
 participate in the Slack discussion. You must use your
-`@pdx.edu` email address and your real name to sign up. A
+`@pdx.edu` email address and your real name to [sign up](https://join.slack.com/psu-oss-2017/signup). A
 link to get you started will be sent to you once the course
 is underway.
 
