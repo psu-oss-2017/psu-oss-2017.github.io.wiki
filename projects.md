@@ -12,6 +12,7 @@ PSU CS 461P/561 Summer 2017
 * [GlobalSynth](http://github.com/randyrollofson/GlobalSynth): Randy Rollofson
 * [Greeb](http://github.com/ChrisGatehouse/Greeb): Chris Gatehouse
 * [Gypsum](http://github.com/mmcbee1/Gypsum): Meghan McBee
+* [HowToPlayBoardGames](https://github.com/saraswathidatar/HowToPlayBoardGames): Saraswathi Datar
 * [Hysh](http://github.com/danieleynis/Hysh): Daniel Eynis, Justin Moore, Rudd Johnson
 * [IRC-For-Me](http://github.com/brdavis/IRC-For-Me): Blair Davis
 * [Mr.Carson-TheButler](http://github.com/Fan-Zhang/Mr.Carson-TheButler): Fan Zhang
