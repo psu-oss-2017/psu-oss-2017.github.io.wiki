@@ -4,7 +4,22 @@ Summer 2017 ([[Sections|sections]])
 
 Things To Do:
 
-* Visit an Open Source Event and write a report: <http://calagator.org>
+* Visit a Local Tech Event and write a report: <http://calagator.org>
+
+  The event will ideally be related to Open Source at least
+  in some vague way. The report should be just a paragraph
+  or two describing who you visited and how it went. Submit
+  your report via this
+  [Google Form](https://goo.gl/forms/vPzrHl2faJp6yR1a2).
+
+* Prepare for your project presentation.
+
+  Project presentations will be the last week of class. *You
+  are required to attend your assigned section for all class
+  time that week.* You must be prepared to present at your
+  first class meeting. There are
+  [[guidelines|presentation-guide]] for your project
+  presentation.
 
 ---
 
@@ -118,8 +133,6 @@ A deduction of between a half-grade and a full
 letter grade will generally be the result of failing
 to meet these requirements (especially the copyright/license
 requirement), so please use this checklist carefully.
-
-There are also [[guidelines|presentation-guide]] for your final presentation.
 
 ---
 
