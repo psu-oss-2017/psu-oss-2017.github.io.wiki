@@ -41,6 +41,6 @@ PSU CS 461P/561 Summer 2017
 * [speedtyper](http://github.com/trmckean/speedtyper): Tyler McKean
 * [teergrube](http://github.com/thuselem/teergrube): Julie Rutherford-Fields, Brian Ginsburg
 * [ue4-ik-system](http://github.com/hacoo/ue4-ik-system): Henry Cooney
-* world0 [api](http://github.com/world0/api) [web](http://github.com/world0/web): Daniel Arredondo
+* world0 [api](http://github.com/world0/api) [web](http://github.com/world0/web): Daniel Arredondo, Molly Shove
 * [WarMaps](https://github.com/ahunger603/WarMaps): Ashton Hunger
-* [ZipBike](https://github.com/abhishektatke/ZipBike): Abhishek Tatke, Rahul Kumar
+* [ZipBike](https://github.com/abhishektatke/ZipBike): Abhishek Tatke, Rahul Kumar, Nihal Jeena
