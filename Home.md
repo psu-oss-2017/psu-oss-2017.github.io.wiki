@@ -4,6 +4,9 @@ Summer 2017 ([[Sections|sections]])
 
 Things To Do:
 
+* If you are not on the [[project list|projects]], it is
+  almost too late! Contact me in class right away.
+
 * Visit a Local Tech Event and write a report: <http://calagator.org>
 
   The event will ideally be related to Open Source at least
@@ -25,8 +28,8 @@ Things To Do:
 
 Welcome.  This Wiki is dedicated to our
 [project course](http://psu-oss-2017.github.io) in open
-source software development for the UNIX environment.  There
-is a list of current projects there.
+source software development for the UNIX environment. The
+list of current [[projects]] is quite impressive.
 
 This is a wiki. A wiki is a collaborative web site: once
 you're registered, you can (and should) help maintain these
