@@ -12,7 +12,8 @@ PSU CS 461P/561 Summer 2017
 * [GlobalSynth](http://github.com/randyrollofson/GlobalSynth): Randy Rollofson
 * [Greeb](http://github.com/ChrisGatehouse/Greeb): Chris Gatehouse
 * [Gypsum](http://github.com/mmcbee1/Gypsum): Meghan McBee
-* [HowToPlayBoardGames](https://github.com/saraswathidatar/HowToPlayBoardGames): Saraswathi Datar
+* [Health-And-Fitness](http://github.com/rshete/Health-And-Fitness): Rasika Shete, Nihal Jeena
+* [HowToPlayBoardGames](http://github.com/saraswathidatar/HowToPlayBoardGames): Saraswathi Datar
 * [Hysh](http://github.com/danieleynis/Hysh): Daniel Eynis, Justin Moore, Rudd Johnson
 * [IRC-For-Me](http://github.com/brdavis/IRC-For-Me): Blair Davis
 * [Mr.Carson-TheButler](http://github.com/Fan-Zhang/Mr.Carson-TheButler): Fan Zhang
@@ -43,5 +44,5 @@ PSU CS 461P/561 Summer 2017
 * [teergrube](http://github.com/thuselem/teergrube): Julie Rutherford-Fields, Brian Ginsburg
 * [ue4-ik-system](http://github.com/hacoo/ue4-ik-system): Henry Cooney
 * world0 [api](http://github.com/world0/api) [web](http://github.com/world0/web): Daniel Arredondo, Molly Shove
-* [WarMaps](https://github.com/ahunger603/WarMaps): Ashton Hunger
-* [ZipBike](https://github.com/abhishektatke/ZipBike): Abhishek Tatke, Rahul Kumar, Nihal Jeena, Rasika Shete
+* [WarMaps](http://github.com/ahunger603/WarMaps): Ashton Hunger
+* [ZipBike](http://github.com/abhishektatke/ZipBike): Abhishek Tatke, Rahul Kumar, Nihal Jeena, Rasika Shete
