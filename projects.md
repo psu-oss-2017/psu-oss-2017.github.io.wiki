@@ -45,4 +45,4 @@ PSU CS 461P/561 Summer 2017
 * [ue4-ik-system](http://github.com/hacoo/ue4-ik-system): Henry Cooney
 * world0 [api](http://github.com/world0/api) [web](http://github.com/world0/web): Daniel Arredondo, Molly Shove
 * [WarMaps](http://github.com/ahunger603/WarMaps): Ashton Hunger
-* [ZipBike](http://github.com/abhishektatke/ZipBike): Abhishek Tatke, Rahul Kumar, Nihal Jeena, Rasika Shete
+* [ZipBike](http://github.com/abhishektatke/ZipBike): Abhishek Tatke, Rahul Kumar
