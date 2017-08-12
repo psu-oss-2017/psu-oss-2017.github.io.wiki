@@ -30,6 +30,7 @@ PSU CS 461P/561 Summer 2017
 * [portableSpoons](http://github.com/christopherbar/portableSpoons): Christopher Bartlett
 * [Post-It-List](http://github.com/ahunger603/Post-It-List): David Stamper, Jonathan Jensen
 * [PSULocator](http://github.com/vunhi/CS461P): Nhi Vu
+* [RTIK](http://github.com/hacoo/rtik): Henry Cooney
 * [scholarly](http://github.com/sos-michael/scholarly): Sos Oganessian
 * [SealsOfFate](http://github.com/Zonr0/SealsOfFate): Andrew Waugh
 * [smart_commuter](http://github.com/mezau532/smart_commuter): Ulysses Meza, Jinghui Han
@@ -41,7 +42,6 @@ PSU CS 461P/561 Summer 2017
 * [TmxSql](http://github.com/stevebpdx/TmxSql): Steve Braich
 * [Traffic-Rush](http://github.com/lamhemanth/Traffic-Rush): Hemanth Lam, Nikhitha Durvasula
 * [TravelMate](http://github.com/olozl/TravelMate): Eunji Lee
-* [ue4-ik-system](http://github.com/hacoo/ue4-ik-system): Henry Cooney
 * [WarMaps](http://github.com/ahunger603/WarMaps): Ashton Hunger
 * [WebSqlLang](http://github.com/tsviet/WebSqlLang): Mykhailo Tsvietukhin
 * world0 [api](http://github.com/world0/api) [web](http://github.com/world0/web): Daniel Arredondo, Molly Shove
